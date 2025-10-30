@@ -3,7 +3,7 @@
 flowchart TD
     A[トップページ] --> B[ドキュメントページ]
     click A "https://gitlab.com/so-x/oda_test/-/wikis/home/test_oda#section" "test_odaへ"
-    click B "./home" "homeへ"
+    click B "https://github.com/so-x/test_project/wiki/test2#section2" "homeへ"
 
 ```
 
